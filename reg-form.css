@@ -1,0 +1,28 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+.container{
+    /* background-color: antiquewhite; */
+    display: flex;
+}
+.sidebar{
+    /* background-color: aquamarine; */
+    flex: 1;
+    height: 100vh;
+    border-right: 1px solid black;
+}
+.content-section{
+    /* background-color: bisque; */
+    flex: 2;
+    height: 100vh;
+}
+.input-section{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.input-container{
+    display: flex;
+    display: row;
+}
